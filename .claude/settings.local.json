@@ -9,7 +9,10 @@
       "WebFetch(domain:github.com)",
       "WebSearch",
       "WebFetch(domain:raw.githubusercontent.com)",
-      "WebFetch(domain:officialskills.sh)"
+      "WebFetch(domain:officialskills.sh)",
+      "Bash(git commit -m 'feat: add Yahboom robot development docs and skill *)",
+      "Bash(gh repo *)",
+      "Bash(git --version)"
     ]
   }
 }
