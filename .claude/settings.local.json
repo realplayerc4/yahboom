@@ -4,7 +4,12 @@
       "Bash(ssh pi@10.42.0.1)",
       "Bash(ssh-keygen -R 10.42.0.1)",
       "Bash(ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null pi@10.42.0.1 \"uname -a; hostname; pwd\")",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit -m 'chore: init repo with gitignore *)",
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:officialskills.sh)"
     ]
   }
 }
