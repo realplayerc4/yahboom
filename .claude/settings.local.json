@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh pi@10.42.0.1)",
+      "Bash(ssh-keygen -R 10.42.0.1)",
+      "Bash(ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null pi@10.42.0.1 \"uname -a; hostname; pwd\")",
+      "Bash(git add *)"
+    ]
+  }
+}

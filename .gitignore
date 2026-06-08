@@ -1,0 +1,24 @@
+# Exclude large tutorial/documentation folder
+MicroROS-Pi5 Robot/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+*.o
+*.so
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+log/
