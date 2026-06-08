@@ -1,18 +1,22 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ssh pi@10.42.0.1)",
-      "Bash(ssh-keygen -R 10.42.0.1)",
-      "Bash(ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null pi@10.42.0.1 \"uname -a; hostname; pwd\")",
-      "Bash(git add *)",
-      "Bash(git commit -m 'chore: init repo with gitignore *)",
+      "Bash(ssh pi@10.42.0.1 *)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh-keyscan *)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git *)",
+      "Bash(curl *)",
+      "Bash(mkdir -p *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(which *)",
       "WebFetch(domain:github.com)",
-      "WebSearch",
       "WebFetch(domain:raw.githubusercontent.com)",
-      "WebFetch(domain:officialskills.sh)",
-      "Bash(git commit -m 'feat: add Yahboom robot development docs and skill *)",
-      "Bash(gh repo *)",
-      "Bash(git --version)"
+      "WebSearch"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\naxto\\.ssh"
     ]
   }
 }
